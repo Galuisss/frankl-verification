@@ -1,0 +1,1921 @@
+import Frankl.CertificateCoefficientData.Rank09
+import Frankl.CertificateCoarseBoxes
+import CertificateLiterals
+import Frankl.CertificateMembership.Rank07
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace Frankl.Certificate.Rank09
+
+nat_blobs "../CertificateRanks/MembershipRank09.bin" [
+  cell000HullIndices : 164,
+  cell001HullIndices : 112,
+  cell002HullIndices : 172,
+  cell003HullIndices : 112,
+  cell004HullIndices : 112,
+  cell005HullIndices : 112,
+  cell006HullIndices : 112,
+  cell007HullIndices : 100,
+  cell008HullIndices : 108,
+  cell009HullIndices : 108,
+  cell010HullIndices : 108,
+  cell011HullIndices : 104,
+  cell012HullIndices : 104,
+  cell013HullIndices : 128,
+  cell014HullIndices : 116,
+  cell015HullIndices : 124,
+  cell016HullIndices : 120,
+  cell017HullIndices : 120,
+  cell018HullIndices : 128,
+  cell019HullIndices : 156,
+  cell020HullIndices : 160,
+  cell021HullIndices : 164,
+  cell022HullIndices : 180,
+  cell023HullIndices : 184,
+  cell024HullIndices : 216,
+  cell025HullIndices : 256,
+  cell026HullIndices : 296,
+  cell027HullIndices : 360,
+  cell028HullIndices : 360,
+  cell029HullIndices : 360,
+  cell030HullIndices : 360,
+  cell031HullIndices : 360,
+  cell032HullIndices : 360,
+  cell033HullIndices : 360,
+  cell034HullIndices : 368,
+  cell035HullIndices : 368,
+  cell036HullIndices : 372,
+  cell037HullIndices : 376,
+  cell038HullIndices : 376,
+  cell039HullIndices : 376,
+  cell040HullIndices : 384,
+  cell041HullIndices : 384,
+  cell042HullIndices : 404,
+  cell043HullIndices : 404,
+  cell044HullIndices : 408,
+  cell045HullIndices : 432,
+  cell046HullIndices : 444,
+  cell047HullIndices : 448,
+  cell048HullIndices : 456,
+  cell049HullIndices : 460,
+  cell050HullIndices : 464,
+  cell051HullIndices : 472,
+  cell052HullIndices : 480,
+  cell053HullIndices : 484,
+  cell054HullIndices : 496,
+  cell055HullIndices : 500,
+  cell056HullIndices : 484,
+  cell057HullIndices : 484,
+  cell058HullIndices : 512,
+  cell059HullIndices : 372,
+  cell060HullIndices : 372,
+  cell061HullIndices : 380,
+  cell062HullIndices : 380,
+  cell063HullIndices : 380,
+  cell064HullIndices : 380,
+  cell065HullIndices : 380,
+  cell066HullIndices : 384,
+  cell067HullIndices : 384,
+  cell068HullIndices : 384,
+  cell069HullIndices : 608,
+  cell070HullIndices : 608,
+  cell071HullIndices : 608,
+  cell072HullIndices : 612,
+  cell073HullIndices : 616,
+  cell074HullIndices : 620,
+  cell075HullIndices : 636,
+  cell076HullIndices : 644,
+  cell077HullIndices : 648,
+  cell078HullIndices : 656,
+  cell079HullIndices : 676,
+  cell080HullIndices : 700,
+  cell081HullIndices : 704,
+  cell082HullIndices : 720,
+  cell083HullIndices : 744,
+  cell084HullIndices : 756,
+  cell085HullIndices : 776,
+  cell086HullIndices : 788,
+  cell087HullIndices : 816,
+  cell088HullIndices : 824,
+  cell089HullIndices : 864,
+  cell090HullIndices : 904,
+  cell091HullIndices : 928,
+  cell092HullIndices : 1216,
+  cell093HullIndices : 1252,
+  cell094HullIndices : 1288,
+  cell095HullIndices : 1308,
+  cell096HullIndices : 1360,
+  cell097HullIndices : 1396,
+  cell098HullIndices : 1444,
+  cell099HullIndices : 1496,
+  cell100HullIndices : 1620,
+  cell101HullIndices : 1700,
+  cell102HullIndices : 1792,
+  cell103HullIndices : 1892,
+  cell104HullIndices : 2060,
+  cell105HullIndices : 2324,
+  cell106HullIndices : 2744,
+  cell107HullIndices : 3580,
+  cell108HullIndices : 1040,
+  cell109HullIndices : 2960,
+  cell110HullIndices : 3192,
+  cell111HullIndices : 3428,
+  cell112HullIndices : 4052,
+  cell113HullIndices : 4724,
+  cell114HullIndices : 5596,
+  cell115HullIndices : 7400,
+  cell116HullIndices : 7040,
+  cell117HullIndices : 6864,
+  cell118HullIndices : 5780,
+  cell119HullIndices : 4700,
+  cell120HullIndices : 4636,
+  cell121HullIndices : 4232,
+  cell122HullIndices : 4092,
+  cell123HullIndices : 3616,
+  cell124HullIndices : 3388,
+  cell125HullIndices : 3272,
+  cell126HullIndices : 948,
+  cell127HullIndices : 2348,
+  cell128HullIndices : 2048,
+  cell129HullIndices : 1892,
+  cell130HullIndices : 1744,
+  cell131HullIndices : 1628,
+  cell132HullIndices : 1412,
+  cell133HullIndices : 1316,
+  cell134HullIndices : 1260,
+  cell135HullIndices : 1160,
+  cell136HullIndices : 1116,
+  cell137HullIndices : 1064,
+  cell138HullIndices : 1000,
+  cell139HullIndices : 988,
+  cell140HullIndices : 936,
+  cell141HullIndices : 568,
+  cell142HullIndices : 552,
+  cell143HullIndices : 544,
+  cell144HullIndices : 812,
+  cell145HullIndices : 784,
+  cell146HullIndices : 748,
+  cell147HullIndices : 728,
+  cell148HullIndices : 704,
+  cell149HullIndices : 680,
+  cell150HullIndices : 660,
+  cell151HullIndices : 636,
+  cell152HullIndices : 604,
+  cell153HullIndices : 592,
+  cell154HullIndices : 588,
+  cell155HullIndices : 576,
+  cell156HullIndices : 576,
+  cell157HullIndices : 564,
+  cell158HullIndices : 560,
+  cell159HullIndices : 556,
+  cell160HullIndices : 540,
+  cell161HullIndices : 516,
+  cell162HullIndices : 508,
+  cell163HullIndices : 504,
+  cell164HullIndices : 180,
+  cell165HullIndices : 160,
+  cell166HullIndices : 112,
+  cell167HullIndices : 100,
+  cell168HullIndices : 84,
+  cell169HullIndices : 68,
+  cell170HullIndices : 68,
+  cell171HullIndices : 60,
+  cell172HullIndices : 44
+]
+
+theorem cell000Membership : CatalogueMembership 41 cell000Rows cell000HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell000Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell000Certificate.rows cell000Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell000Membership.exists hr
+
+theorem cell001Membership : CatalogueMembership 28 cell001Rows cell001HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell001Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell001Certificate.rows cell001Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell001Membership.exists hr
+
+theorem cell002Membership : CatalogueMembership 43 cell002Rows cell002HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell002Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell002Certificate.rows cell002Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell002Membership.exists hr
+
+theorem cell003Membership : CatalogueMembership 28 cell003Rows cell003HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell003Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell003Certificate.rows cell003Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell003Membership.exists hr
+
+theorem cell004Membership : CatalogueMembership 28 cell004Rows cell004HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell004Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell004Certificate.rows cell004Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell004Membership.exists hr
+
+theorem cell005Membership : CatalogueMembership 28 cell005Rows cell005HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell005Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell005Certificate.rows cell005Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell005Membership.exists hr
+
+theorem cell006Membership : CatalogueMembership 28 cell006Rows cell006HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell006Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell006Certificate.rows cell006Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell006Membership.exists hr
+
+theorem cell007Membership : CatalogueMembership 25 cell007Rows cell007HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell007Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell007Certificate.rows cell007Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell007Membership.exists hr
+
+theorem cell008Membership : CatalogueMembership 27 cell008Rows cell008HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell008Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell008Certificate.rows cell008Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell008Membership.exists hr
+
+theorem cell009Membership : CatalogueMembership 27 cell009Rows cell009HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell009Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell009Certificate.rows cell009Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell009Membership.exists hr
+
+theorem cell010Membership : CatalogueMembership 27 cell010Rows cell010HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell010Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell010Certificate.rows cell010Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell010Membership.exists hr
+
+theorem cell011Membership : CatalogueMembership 26 cell011Rows cell011HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell011Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell011Certificate.rows cell011Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell011Membership.exists hr
+
+theorem cell012Membership : CatalogueMembership 26 cell012Rows cell012HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell012Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell012Certificate.rows cell012Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell012Membership.exists hr
+
+theorem cell013Membership : CatalogueMembership 32 cell013Rows cell013HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell013Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell013Certificate.rows cell013Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell013Membership.exists hr
+
+theorem cell014Membership : CatalogueMembership 29 cell014Rows cell014HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell014Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell014Certificate.rows cell014Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell014Membership.exists hr
+
+theorem cell015Membership : CatalogueMembership 31 cell015Rows cell015HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell015Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell015Certificate.rows cell015Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell015Membership.exists hr
+
+theorem cell016Membership : CatalogueMembership 30 cell016Rows cell016HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell016Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell016Certificate.rows cell016Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell016Membership.exists hr
+
+theorem cell017Membership : CatalogueMembership 30 cell017Rows cell017HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell017Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell017Certificate.rows cell017Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell017Membership.exists hr
+
+theorem cell018Membership : CatalogueMembership 32 cell018Rows cell018HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell018Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell018Certificate.rows cell018Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell018Membership.exists hr
+
+theorem cell019Membership : CatalogueMembership 39 cell019Rows cell019HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell019Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell019Certificate.rows cell019Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell019Membership.exists hr
+
+theorem cell020Membership : CatalogueMembership 40 cell020Rows cell020HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell020Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell020Certificate.rows cell020Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell020Membership.exists hr
+
+theorem cell021Membership : CatalogueMembership 41 cell021Rows cell021HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell021Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell021Certificate.rows cell021Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell021Membership.exists hr
+
+theorem cell022Membership : CatalogueMembership 45 cell022Rows cell022HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell022Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell022Certificate.rows cell022Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell022Membership.exists hr
+
+theorem cell023Membership : CatalogueMembership 46 cell023Rows cell023HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell023Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell023Certificate.rows cell023Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell023Membership.exists hr
+
+theorem cell024Membership : CatalogueMembership 54 cell024Rows cell024HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell024Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell024Certificate.rows cell024Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell024Membership.exists hr
+
+theorem cell025Membership : CatalogueMembership 64 cell025Rows cell025HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell025Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell025Certificate.rows cell025Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell025Membership.exists hr
+
+theorem cell026Membership : CatalogueMembership 74 cell026Rows cell026HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell026Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell026Certificate.rows cell026Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell026Membership.exists hr
+
+theorem cell027Membership : CatalogueMembership 90 cell027Rows cell027HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell027Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell027Certificate.rows cell027Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell027Membership.exists hr
+
+theorem cell028Membership : CatalogueMembership 90 cell028Rows cell028HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell028Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell028Certificate.rows cell028Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell028Membership.exists hr
+
+theorem cell029Membership : CatalogueMembership 90 cell029Rows cell029HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell029Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell029Certificate.rows cell029Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell029Membership.exists hr
+
+theorem cell030Membership : CatalogueMembership 90 cell030Rows cell030HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell030Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell030Certificate.rows cell030Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell030Membership.exists hr
+
+theorem cell031Membership : CatalogueMembership 90 cell031Rows cell031HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell031Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell031Certificate.rows cell031Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell031Membership.exists hr
+
+theorem cell032Membership : CatalogueMembership 90 cell032Rows cell032HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell032Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell032Certificate.rows cell032Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell032Membership.exists hr
+
+theorem cell033Membership : CatalogueMembership 90 cell033Rows cell033HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell033Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell033Certificate.rows cell033Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell033Membership.exists hr
+
+theorem cell034Membership : CatalogueMembership 92 cell034Rows cell034HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell034Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell034Certificate.rows cell034Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell034Membership.exists hr
+
+theorem cell035Membership : CatalogueMembership 92 cell035Rows cell035HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell035Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell035Certificate.rows cell035Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell035Membership.exists hr
+
+theorem cell036Membership : CatalogueMembership 93 cell036Rows cell036HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell036Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell036Certificate.rows cell036Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell036Membership.exists hr
+
+theorem cell037Membership : CatalogueMembership 94 cell037Rows cell037HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell037Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell037Certificate.rows cell037Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell037Membership.exists hr
+
+theorem cell038Membership : CatalogueMembership 94 cell038Rows cell038HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell038Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell038Certificate.rows cell038Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell038Membership.exists hr
+
+theorem cell039Membership : CatalogueMembership 94 cell039Rows cell039HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell039Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell039Certificate.rows cell039Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell039Membership.exists hr
+
+theorem cell040Membership : CatalogueMembership 96 cell040Rows cell040HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell040Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell040Certificate.rows cell040Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell040Membership.exists hr
+
+theorem cell041Membership : CatalogueMembership 96 cell041Rows cell041HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell041Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell041Certificate.rows cell041Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell041Membership.exists hr
+
+theorem cell042Membership : CatalogueMembership 101 cell042Rows cell042HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell042Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell042Certificate.rows cell042Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell042Membership.exists hr
+
+theorem cell043Membership : CatalogueMembership 101 cell043Rows cell043HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell043Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell043Certificate.rows cell043Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell043Membership.exists hr
+
+theorem cell044Membership : CatalogueMembership 102 cell044Rows cell044HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell044Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell044Certificate.rows cell044Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell044Membership.exists hr
+
+theorem cell045Membership : CatalogueMembership 108 cell045Rows cell045HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell045Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell045Certificate.rows cell045Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell045Membership.exists hr
+
+theorem cell046Membership : CatalogueMembership 111 cell046Rows cell046HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell046Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell046Certificate.rows cell046Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell046Membership.exists hr
+
+theorem cell047Membership : CatalogueMembership 112 cell047Rows cell047HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell047Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell047Certificate.rows cell047Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell047Membership.exists hr
+
+theorem cell048Membership : CatalogueMembership 114 cell048Rows cell048HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell048Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell048Certificate.rows cell048Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell048Membership.exists hr
+
+theorem cell049Membership : CatalogueMembership 115 cell049Rows cell049HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell049Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell049Certificate.rows cell049Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell049Membership.exists hr
+
+theorem cell050Membership : CatalogueMembership 116 cell050Rows cell050HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell050Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell050Certificate.rows cell050Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell050Membership.exists hr
+
+theorem cell051Membership : CatalogueMembership 118 cell051Rows cell051HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell051Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell051Certificate.rows cell051Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell051Membership.exists hr
+
+theorem cell052Membership : CatalogueMembership 120 cell052Rows cell052HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell052Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell052Certificate.rows cell052Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell052Membership.exists hr
+
+theorem cell053Membership : CatalogueMembership 121 cell053Rows cell053HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell053Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell053Certificate.rows cell053Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell053Membership.exists hr
+
+theorem cell054Membership : CatalogueMembership 124 cell054Rows cell054HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell054Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell054Certificate.rows cell054Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell054Membership.exists hr
+
+theorem cell055Membership : CatalogueMembership 125 cell055Rows cell055HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell055Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell055Certificate.rows cell055Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell055Membership.exists hr
+
+theorem cell056Membership : CatalogueMembership 121 cell056Rows cell056HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell056Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell056Certificate.rows cell056Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell056Membership.exists hr
+
+theorem cell057Membership : CatalogueMembership 121 cell057Rows cell057HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell057Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell057Certificate.rows cell057Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell057Membership.exists hr
+
+theorem cell058Membership : CatalogueMembership 128 cell058Rows cell058HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell058Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell058Certificate.rows cell058Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell058Membership.exists hr
+
+theorem cell059Membership : CatalogueMembership 93 cell059Rows cell059HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell059Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell059Certificate.rows cell059Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell059Membership.exists hr
+
+theorem cell060Membership : CatalogueMembership 93 cell060Rows cell060HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell060Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell060Certificate.rows cell060Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell060Membership.exists hr
+
+theorem cell061Membership : CatalogueMembership 95 cell061Rows cell061HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell061Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell061Certificate.rows cell061Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell061Membership.exists hr
+
+theorem cell062Membership : CatalogueMembership 95 cell062Rows cell062HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell062Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell062Certificate.rows cell062Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell062Membership.exists hr
+
+theorem cell063Membership : CatalogueMembership 95 cell063Rows cell063HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell063Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell063Certificate.rows cell063Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell063Membership.exists hr
+
+theorem cell064Membership : CatalogueMembership 95 cell064Rows cell064HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell064Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell064Certificate.rows cell064Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell064Membership.exists hr
+
+theorem cell065Membership : CatalogueMembership 95 cell065Rows cell065HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell065Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell065Certificate.rows cell065Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell065Membership.exists hr
+
+theorem cell066Membership : CatalogueMembership 96 cell066Rows cell066HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell066Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell066Certificate.rows cell066Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell066Membership.exists hr
+
+theorem cell067Membership : CatalogueMembership 96 cell067Rows cell067HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell067Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell067Certificate.rows cell067Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell067Membership.exists hr
+
+theorem cell068Membership : CatalogueMembership 96 cell068Rows cell068HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell068Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell068Certificate.rows cell068Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell068Membership.exists hr
+
+theorem cell069Membership : CatalogueMembership 152 cell069Rows cell069HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell069Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell069Certificate.rows cell069Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell069Membership.exists hr
+
+theorem cell070Membership : CatalogueMembership 152 cell070Rows cell070HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell070Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell070Certificate.rows cell070Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell070Membership.exists hr
+
+theorem cell071Membership : CatalogueMembership 152 cell071Rows cell071HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell071Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell071Certificate.rows cell071Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell071Membership.exists hr
+
+theorem cell072Membership : CatalogueMembership 153 cell072Rows cell072HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell072Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell072Certificate.rows cell072Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell072Membership.exists hr
+
+theorem cell073Membership : CatalogueMembership 154 cell073Rows cell073HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell073Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell073Certificate.rows cell073Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell073Membership.exists hr
+
+theorem cell074Membership : CatalogueMembership 155 cell074Rows cell074HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell074Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell074Certificate.rows cell074Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell074Membership.exists hr
+
+theorem cell075Membership : CatalogueMembership 159 cell075Rows cell075HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell075Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell075Certificate.rows cell075Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell075Membership.exists hr
+
+theorem cell076Membership : CatalogueMembership 161 cell076Rows cell076HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell076Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell076Certificate.rows cell076Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell076Membership.exists hr
+
+theorem cell077Membership : CatalogueMembership 162 cell077Rows cell077HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell077Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell077Certificate.rows cell077Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell077Membership.exists hr
+
+theorem cell078Membership : CatalogueMembership 164 cell078Rows cell078HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell078Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell078Certificate.rows cell078Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell078Membership.exists hr
+
+theorem cell079Membership : CatalogueMembership 169 cell079Rows cell079HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell079Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell079Certificate.rows cell079Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell079Membership.exists hr
+
+theorem cell080Membership : CatalogueMembership 175 cell080Rows cell080HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell080Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell080Certificate.rows cell080Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell080Membership.exists hr
+
+theorem cell081Membership : CatalogueMembership 176 cell081Rows cell081HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell081Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell081Certificate.rows cell081Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell081Membership.exists hr
+
+theorem cell082Membership : CatalogueMembership 180 cell082Rows cell082HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell082Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell082Certificate.rows cell082Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell082Membership.exists hr
+
+theorem cell083Membership : CatalogueMembership 186 cell083Rows cell083HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell083Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell083Certificate.rows cell083Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell083Membership.exists hr
+
+theorem cell084Membership : CatalogueMembership 189 cell084Rows cell084HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell084Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell084Certificate.rows cell084Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell084Membership.exists hr
+
+theorem cell085Membership : CatalogueMembership 194 cell085Rows cell085HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell085Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell085Certificate.rows cell085Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell085Membership.exists hr
+
+theorem cell086Membership : CatalogueMembership 197 cell086Rows cell086HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell086Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell086Certificate.rows cell086Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell086Membership.exists hr
+
+theorem cell087Membership : CatalogueMembership 204 cell087Rows cell087HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell087Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell087Certificate.rows cell087Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell087Membership.exists hr
+
+theorem cell088Membership : CatalogueMembership 206 cell088Rows cell088HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell088Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell088Certificate.rows cell088Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell088Membership.exists hr
+
+theorem cell089Membership : CatalogueMembership 216 cell089Rows cell089HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell089Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell089Certificate.rows cell089Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell089Membership.exists hr
+
+theorem cell090Membership : CatalogueMembership 226 cell090Rows cell090HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell090Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell090Certificate.rows cell090Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell090Membership.exists hr
+
+theorem cell091Membership : CatalogueMembership 232 cell091Rows cell091HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell091Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell091Certificate.rows cell091Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell091Membership.exists hr
+
+theorem cell092Membership : CatalogueMembership 304 cell092Rows cell092HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell092Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell092Certificate.rows cell092Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell092Membership.exists hr
+
+theorem cell093Membership : CatalogueMembership 313 cell093Rows cell093HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell093Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell093Certificate.rows cell093Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell093Membership.exists hr
+
+theorem cell094Membership : CatalogueMembership 322 cell094Rows cell094HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell094Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell094Certificate.rows cell094Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell094Membership.exists hr
+
+theorem cell095Membership : CatalogueMembership 327 cell095Rows cell095HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell095Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell095Certificate.rows cell095Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell095Membership.exists hr
+
+theorem cell096Membership : CatalogueMembership 340 cell096Rows cell096HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell096Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell096Certificate.rows cell096Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell096Membership.exists hr
+
+theorem cell097Membership : CatalogueMembership 349 cell097Rows cell097HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell097Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell097Certificate.rows cell097Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell097Membership.exists hr
+
+theorem cell098Membership : CatalogueMembership 361 cell098Rows cell098HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell098Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell098Certificate.rows cell098Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell098Membership.exists hr
+
+theorem cell099Membership : CatalogueMembership 374 cell099Rows cell099HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell099Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell099Certificate.rows cell099Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell099Membership.exists hr
+
+theorem cell100Membership : CatalogueMembership 405 cell100Rows cell100HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell100Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell100Certificate.rows cell100Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell100Membership.exists hr
+
+theorem cell101Membership : CatalogueMembership 425 cell101Rows cell101HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell101Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell101Certificate.rows cell101Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell101Membership.exists hr
+
+theorem cell102Membership : CatalogueMembership 448 cell102Rows cell102HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell102Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell102Certificate.rows cell102Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell102Membership.exists hr
+
+theorem cell103Membership : CatalogueMembership 473 cell103Rows cell103HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell103Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell103Certificate.rows cell103Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell103Membership.exists hr
+
+theorem cell104Membership : CatalogueMembership 515 cell104Rows cell104HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell104Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell104Certificate.rows cell104Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell104Membership.exists hr
+
+theorem cell105Membership : CatalogueMembership 581 cell105Rows cell105HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell105Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell105Certificate.rows cell105Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell105Membership.exists hr
+
+theorem cell106Membership : CatalogueMembership 686 cell106Rows cell106HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell106Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell106Certificate.rows cell106Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell106Membership.exists hr
+
+theorem cell107Membership : CatalogueMembership 895 cell107Rows cell107HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell107Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell107Certificate.rows cell107Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell107Membership.exists hr
+
+theorem cell108Membership : CatalogueMembership 260 cell108Rows cell108HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell108Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell108Certificate.rows cell108Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell108Membership.exists hr
+
+theorem cell109Membership : CatalogueMembership 740 cell109Rows cell109HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell109Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell109Certificate.rows cell109Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell109Membership.exists hr
+
+theorem cell110Membership : CatalogueMembership 798 cell110Rows cell110HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell110Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell110Certificate.rows cell110Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell110Membership.exists hr
+
+theorem cell111Membership : CatalogueMembership 857 cell111Rows cell111HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell111Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell111Certificate.rows cell111Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell111Membership.exists hr
+
+theorem cell112Membership : CatalogueMembership 1013 cell112Rows cell112HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell112Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell112Certificate.rows cell112Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell112Membership.exists hr
+
+theorem cell113Membership : CatalogueMembership 1181 cell113Rows cell113HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell113Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell113Certificate.rows cell113Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell113Membership.exists hr
+
+theorem cell114Membership : CatalogueMembership 1399 cell114Rows cell114HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell114Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell114Certificate.rows cell114Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell114Membership.exists hr
+
+theorem cell115Membership : CatalogueMembership 1850 cell115Rows cell115HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell115Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell115Certificate.rows cell115Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell115Membership.exists hr
+
+theorem cell116Membership : CatalogueMembership 1760 cell116Rows cell116HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell116Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell116Certificate.rows cell116Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell116Membership.exists hr
+
+theorem cell117Membership : CatalogueMembership 1716 cell117Rows cell117HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell117Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell117Certificate.rows cell117Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell117Membership.exists hr
+
+theorem cell118Membership : CatalogueMembership 1445 cell118Rows cell118HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell118Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell118Certificate.rows cell118Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell118Membership.exists hr
+
+theorem cell119Membership : CatalogueMembership 1175 cell119Rows cell119HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell119Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell119Certificate.rows cell119Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell119Membership.exists hr
+
+theorem cell120Membership : CatalogueMembership 1159 cell120Rows cell120HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell120Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell120Certificate.rows cell120Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell120Membership.exists hr
+
+theorem cell121Membership : CatalogueMembership 1058 cell121Rows cell121HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell121Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell121Certificate.rows cell121Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell121Membership.exists hr
+
+theorem cell122Membership : CatalogueMembership 1023 cell122Rows cell122HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell122Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell122Certificate.rows cell122Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell122Membership.exists hr
+
+theorem cell123Membership : CatalogueMembership 904 cell123Rows cell123HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell123Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell123Certificate.rows cell123Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell123Membership.exists hr
+
+theorem cell124Membership : CatalogueMembership 847 cell124Rows cell124HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell124Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell124Certificate.rows cell124Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell124Membership.exists hr
+
+theorem cell125Membership : CatalogueMembership 818 cell125Rows cell125HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell125Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell125Certificate.rows cell125Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell125Membership.exists hr
+
+theorem cell126Membership : CatalogueMembership 237 cell126Rows cell126HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell126Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell126Certificate.rows cell126Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell126Membership.exists hr
+
+theorem cell127Membership : CatalogueMembership 587 cell127Rows cell127HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell127Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell127Certificate.rows cell127Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell127Membership.exists hr
+
+theorem cell128Membership : CatalogueMembership 512 cell128Rows cell128HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell128Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell128Certificate.rows cell128Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell128Membership.exists hr
+
+theorem cell129Membership : CatalogueMembership 473 cell129Rows cell129HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell129Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell129Certificate.rows cell129Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell129Membership.exists hr
+
+theorem cell130Membership : CatalogueMembership 436 cell130Rows cell130HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell130Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell130Certificate.rows cell130Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell130Membership.exists hr
+
+theorem cell131Membership : CatalogueMembership 407 cell131Rows cell131HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell131Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell131Certificate.rows cell131Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell131Membership.exists hr
+
+theorem cell132Membership : CatalogueMembership 353 cell132Rows cell132HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell132Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell132Certificate.rows cell132Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell132Membership.exists hr
+
+theorem cell133Membership : CatalogueMembership 329 cell133Rows cell133HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell133Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell133Certificate.rows cell133Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell133Membership.exists hr
+
+theorem cell134Membership : CatalogueMembership 315 cell134Rows cell134HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell134Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell134Certificate.rows cell134Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell134Membership.exists hr
+
+theorem cell135Membership : CatalogueMembership 290 cell135Rows cell135HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell135Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell135Certificate.rows cell135Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell135Membership.exists hr
+
+theorem cell136Membership : CatalogueMembership 279 cell136Rows cell136HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell136Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell136Certificate.rows cell136Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell136Membership.exists hr
+
+theorem cell137Membership : CatalogueMembership 266 cell137Rows cell137HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell137Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell137Certificate.rows cell137Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell137Membership.exists hr
+
+theorem cell138Membership : CatalogueMembership 250 cell138Rows cell138HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell138Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell138Certificate.rows cell138Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell138Membership.exists hr
+
+theorem cell139Membership : CatalogueMembership 247 cell139Rows cell139HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell139Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell139Certificate.rows cell139Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell139Membership.exists hr
+
+theorem cell140Membership : CatalogueMembership 234 cell140Rows cell140HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell140Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell140Certificate.rows cell140Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell140Membership.exists hr
+
+theorem cell141Membership : CatalogueMembership 142 cell141Rows cell141HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell141Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell141Certificate.rows cell141Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell141Membership.exists hr
+
+theorem cell142Membership : CatalogueMembership 138 cell142Rows cell142HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell142Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell142Certificate.rows cell142Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell142Membership.exists hr
+
+theorem cell143Membership : CatalogueMembership 136 cell143Rows cell143HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell143Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell143Certificate.rows cell143Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell143Membership.exists hr
+
+theorem cell144Membership : CatalogueMembership 203 cell144Rows cell144HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell144Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell144Certificate.rows cell144Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell144Membership.exists hr
+
+theorem cell145Membership : CatalogueMembership 196 cell145Rows cell145HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell145Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell145Certificate.rows cell145Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell145Membership.exists hr
+
+theorem cell146Membership : CatalogueMembership 187 cell146Rows cell146HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell146Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell146Certificate.rows cell146Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell146Membership.exists hr
+
+theorem cell147Membership : CatalogueMembership 182 cell147Rows cell147HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell147Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell147Certificate.rows cell147Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell147Membership.exists hr
+
+theorem cell148Membership : CatalogueMembership 176 cell148Rows cell148HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell148Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell148Certificate.rows cell148Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell148Membership.exists hr
+
+theorem cell149Membership : CatalogueMembership 170 cell149Rows cell149HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell149Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell149Certificate.rows cell149Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell149Membership.exists hr
+
+theorem cell150Membership : CatalogueMembership 165 cell150Rows cell150HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell150Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell150Certificate.rows cell150Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell150Membership.exists hr
+
+theorem cell151Membership : CatalogueMembership 159 cell151Rows cell151HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell151Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell151Certificate.rows cell151Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell151Membership.exists hr
+
+theorem cell152Membership : CatalogueMembership 151 cell152Rows cell152HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell152Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell152Certificate.rows cell152Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell152Membership.exists hr
+
+theorem cell153Membership : CatalogueMembership 148 cell153Rows cell153HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell153Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell153Certificate.rows cell153Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell153Membership.exists hr
+
+theorem cell154Membership : CatalogueMembership 147 cell154Rows cell154HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell154Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell154Certificate.rows cell154Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell154Membership.exists hr
+
+theorem cell155Membership : CatalogueMembership 144 cell155Rows cell155HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell155Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell155Certificate.rows cell155Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell155Membership.exists hr
+
+theorem cell156Membership : CatalogueMembership 144 cell156Rows cell156HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell156Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell156Certificate.rows cell156Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell156Membership.exists hr
+
+theorem cell157Membership : CatalogueMembership 141 cell157Rows cell157HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell157Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell157Certificate.rows cell157Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell157Membership.exists hr
+
+theorem cell158Membership : CatalogueMembership 140 cell158Rows cell158HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell158Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell158Certificate.rows cell158Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell158Membership.exists hr
+
+theorem cell159Membership : CatalogueMembership 139 cell159Rows cell159HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell159Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell159Certificate.rows cell159Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell159Membership.exists hr
+
+theorem cell160Membership : CatalogueMembership 135 cell160Rows cell160HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell160Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell160Certificate.rows cell160Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell160Membership.exists hr
+
+theorem cell161Membership : CatalogueMembership 129 cell161Rows cell161HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell161Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell161Certificate.rows cell161Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell161Membership.exists hr
+
+theorem cell162Membership : CatalogueMembership 127 cell162Rows cell162HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell162Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell162Certificate.rows cell162Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell162Membership.exists hr
+
+theorem cell163Membership : CatalogueMembership 126 cell163Rows cell163HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell163Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell163Certificate.rows cell163Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell163Membership.exists hr
+
+theorem cell164Membership : CatalogueMembership 45 cell164Rows cell164HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell164Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell164Certificate.rows cell164Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell164Membership.exists hr
+
+theorem cell165Membership : CatalogueMembership 40 cell165Rows cell165HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell165Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell165Certificate.rows cell165Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell165Membership.exists hr
+
+theorem cell166Membership : CatalogueMembership 28 cell166Rows cell166HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell166Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell166Certificate.rows cell166Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell166Membership.exists hr
+
+theorem cell167Membership : CatalogueMembership 25 cell167Rows cell167HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell167Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell167Certificate.rows cell167Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell167Membership.exists hr
+
+theorem cell168Membership : CatalogueMembership 21 cell168Rows cell168HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell168Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell168Certificate.rows cell168Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell168Membership.exists hr
+
+theorem cell169Membership : CatalogueMembership 17 cell169Rows cell169HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell169Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell169Certificate.rows cell169Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell169Membership.exists hr
+
+theorem cell170Membership : CatalogueMembership 17 cell170Rows cell170HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell170Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell170Certificate.rows cell170Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell170Membership.exists hr
+
+theorem cell171Membership : CatalogueMembership 15 cell171Rows cell171HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell171Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell171Certificate.rows cell171Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell171Membership.exists hr
+
+theorem cell172Membership : CatalogueMembership 11 cell172Rows cell172HullIndices := by
+  unfold CatalogueMembership
+  decide +kernel
+
+theorem cell172Rows_catalogue {row : ℕ}
+    (hr : row ∈ packedRecords 768 cell172Certificate.rows cell172Certificate.data) :
+    ∃ i : Fin 26161, row = coarseRecord i :=
+  cell172Membership.exists hr
+
+theorem certificates_membership (cell : Fin 173) {row : ℕ}
+    (hr : row ∈ packedRecords 768 (certificates cell).rows (certificates cell).data) :
+    ∃ i : Fin 26161, row = coarseRecord i := by
+  fin_cases cell
+  · exact cell000Rows_catalogue hr
+  · exact cell001Rows_catalogue hr
+  · exact cell002Rows_catalogue hr
+  · exact cell003Rows_catalogue hr
+  · exact cell004Rows_catalogue hr
+  · exact cell005Rows_catalogue hr
+  · exact cell006Rows_catalogue hr
+  · exact cell007Rows_catalogue hr
+  · exact cell008Rows_catalogue hr
+  · exact cell009Rows_catalogue hr
+  · exact cell010Rows_catalogue hr
+  · exact cell011Rows_catalogue hr
+  · exact cell012Rows_catalogue hr
+  · exact cell013Rows_catalogue hr
+  · exact cell014Rows_catalogue hr
+  · exact cell015Rows_catalogue hr
+  · exact cell016Rows_catalogue hr
+  · exact cell017Rows_catalogue hr
+  · exact cell018Rows_catalogue hr
+  · exact cell019Rows_catalogue hr
+  · exact cell020Rows_catalogue hr
+  · exact cell021Rows_catalogue hr
+  · exact cell022Rows_catalogue hr
+  · exact cell023Rows_catalogue hr
+  · exact cell024Rows_catalogue hr
+  · exact cell025Rows_catalogue hr
+  · exact cell026Rows_catalogue hr
+  · exact cell027Rows_catalogue hr
+  · exact cell028Rows_catalogue hr
+  · exact cell029Rows_catalogue hr
+  · exact cell030Rows_catalogue hr
+  · exact cell031Rows_catalogue hr
+  · exact cell032Rows_catalogue hr
+  · exact cell033Rows_catalogue hr
+  · exact cell034Rows_catalogue hr
+  · exact cell035Rows_catalogue hr
+  · exact cell036Rows_catalogue hr
+  · exact cell037Rows_catalogue hr
+  · exact cell038Rows_catalogue hr
+  · exact cell039Rows_catalogue hr
+  · exact cell040Rows_catalogue hr
+  · exact cell041Rows_catalogue hr
+  · exact cell042Rows_catalogue hr
+  · exact cell043Rows_catalogue hr
+  · exact cell044Rows_catalogue hr
+  · exact cell045Rows_catalogue hr
+  · exact cell046Rows_catalogue hr
+  · exact cell047Rows_catalogue hr
+  · exact cell048Rows_catalogue hr
+  · exact cell049Rows_catalogue hr
+  · exact cell050Rows_catalogue hr
+  · exact cell051Rows_catalogue hr
+  · exact cell052Rows_catalogue hr
+  · exact cell053Rows_catalogue hr
+  · exact cell054Rows_catalogue hr
+  · exact cell055Rows_catalogue hr
+  · exact cell056Rows_catalogue hr
+  · exact cell057Rows_catalogue hr
+  · exact cell058Rows_catalogue hr
+  · exact cell059Rows_catalogue hr
+  · exact cell060Rows_catalogue hr
+  · exact cell061Rows_catalogue hr
+  · exact cell062Rows_catalogue hr
+  · exact cell063Rows_catalogue hr
+  · exact cell064Rows_catalogue hr
+  · exact cell065Rows_catalogue hr
+  · exact cell066Rows_catalogue hr
+  · exact cell067Rows_catalogue hr
+  · exact cell068Rows_catalogue hr
+  · exact cell069Rows_catalogue hr
+  · exact cell070Rows_catalogue hr
+  · exact cell071Rows_catalogue hr
+  · exact cell072Rows_catalogue hr
+  · exact cell073Rows_catalogue hr
+  · exact cell074Rows_catalogue hr
+  · exact cell075Rows_catalogue hr
+  · exact cell076Rows_catalogue hr
+  · exact cell077Rows_catalogue hr
+  · exact cell078Rows_catalogue hr
+  · exact cell079Rows_catalogue hr
+  · exact cell080Rows_catalogue hr
+  · exact cell081Rows_catalogue hr
+  · exact cell082Rows_catalogue hr
+  · exact cell083Rows_catalogue hr
+  · exact cell084Rows_catalogue hr
+  · exact cell085Rows_catalogue hr
+  · exact cell086Rows_catalogue hr
+  · exact cell087Rows_catalogue hr
+  · exact cell088Rows_catalogue hr
+  · exact cell089Rows_catalogue hr
+  · exact cell090Rows_catalogue hr
+  · exact cell091Rows_catalogue hr
+  · exact cell092Rows_catalogue hr
+  · exact cell093Rows_catalogue hr
+  · exact cell094Rows_catalogue hr
+  · exact cell095Rows_catalogue hr
+  · exact cell096Rows_catalogue hr
+  · exact cell097Rows_catalogue hr
+  · exact cell098Rows_catalogue hr
+  · exact cell099Rows_catalogue hr
+  · exact cell100Rows_catalogue hr
+  · exact cell101Rows_catalogue hr
+  · exact cell102Rows_catalogue hr
+  · exact cell103Rows_catalogue hr
+  · exact cell104Rows_catalogue hr
+  · exact cell105Rows_catalogue hr
+  · exact cell106Rows_catalogue hr
+  · exact cell107Rows_catalogue hr
+  · exact cell108Rows_catalogue hr
+  · exact cell109Rows_catalogue hr
+  · exact cell110Rows_catalogue hr
+  · exact cell111Rows_catalogue hr
+  · exact cell112Rows_catalogue hr
+  · exact cell113Rows_catalogue hr
+  · exact cell114Rows_catalogue hr
+  · exact cell115Rows_catalogue hr
+  · exact cell116Rows_catalogue hr
+  · exact cell117Rows_catalogue hr
+  · exact cell118Rows_catalogue hr
+  · exact cell119Rows_catalogue hr
+  · exact cell120Rows_catalogue hr
+  · exact cell121Rows_catalogue hr
+  · exact cell122Rows_catalogue hr
+  · exact cell123Rows_catalogue hr
+  · exact cell124Rows_catalogue hr
+  · exact cell125Rows_catalogue hr
+  · exact cell126Rows_catalogue hr
+  · exact cell127Rows_catalogue hr
+  · exact cell128Rows_catalogue hr
+  · exact cell129Rows_catalogue hr
+  · exact cell130Rows_catalogue hr
+  · exact cell131Rows_catalogue hr
+  · exact cell132Rows_catalogue hr
+  · exact cell133Rows_catalogue hr
+  · exact cell134Rows_catalogue hr
+  · exact cell135Rows_catalogue hr
+  · exact cell136Rows_catalogue hr
+  · exact cell137Rows_catalogue hr
+  · exact cell138Rows_catalogue hr
+  · exact cell139Rows_catalogue hr
+  · exact cell140Rows_catalogue hr
+  · exact cell141Rows_catalogue hr
+  · exact cell142Rows_catalogue hr
+  · exact cell143Rows_catalogue hr
+  · exact cell144Rows_catalogue hr
+  · exact cell145Rows_catalogue hr
+  · exact cell146Rows_catalogue hr
+  · exact cell147Rows_catalogue hr
+  · exact cell148Rows_catalogue hr
+  · exact cell149Rows_catalogue hr
+  · exact cell150Rows_catalogue hr
+  · exact cell151Rows_catalogue hr
+  · exact cell152Rows_catalogue hr
+  · exact cell153Rows_catalogue hr
+  · exact cell154Rows_catalogue hr
+  · exact cell155Rows_catalogue hr
+  · exact cell156Rows_catalogue hr
+  · exact cell157Rows_catalogue hr
+  · exact cell158Rows_catalogue hr
+  · exact cell159Rows_catalogue hr
+  · exact cell160Rows_catalogue hr
+  · exact cell161Rows_catalogue hr
+  · exact cell162Rows_catalogue hr
+  · exact cell163Rows_catalogue hr
+  · exact cell164Rows_catalogue hr
+  · exact cell165Rows_catalogue hr
+  · exact cell166Rows_catalogue hr
+  · exact cell167Rows_catalogue hr
+  · exact cell168Rows_catalogue hr
+  · exact cell169Rows_catalogue hr
+  · exact cell170Rows_catalogue hr
+  · exact cell171Rows_catalogue hr
+  · exact cell172Rows_catalogue hr
+
+end Frankl.Certificate.Rank09

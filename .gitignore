@@ -1,0 +1,5 @@
+/.lake/
+/.ruff_cache/
+*.olean
+*.ilean
+__pycache__/
